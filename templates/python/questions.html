@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Q&A - Interview Prep</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f0f12;
+            --bg-card: #1a1a20;
+            --accent: #00d4aa;
+            --text: #e8e8ed;
+            --text-muted: #888;
+            --border: #2a2a32;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Outfit', sans-serif; background: var(--bg-dark); color: var(--text); min-height: 100vh; }
+        .header {
+            padding: 16px 24px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .back { color: var(--text-muted); text-decoration: none; }
+        .back:hover { color: var(--accent); }
+        .main { max-width: 800px; margin: 0 auto; padding: 32px 24px; }
+        h1 { font-size: 1.6rem; margin-bottom: 24px; }
+        .section { margin-bottom: 40px; }
+        .section h2 {
+            font-size: 1.1rem;
+            color: var(--accent);
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+        .qa-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        .qa-card .q {
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+        .qa-card .a {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="/python" class="back">← Python</a>
+    </header>
+    <main class="main">
+        <h1>Python Interview Questions & Answers</h1>
+
+        <section class="section">
+            <h2>Python Basics</h2>
+            {% for item in python_qa %}
+            <div class="qa-card">
+                <div class="q">Q: {{ item.q }}</div>
+                <div class="a">A: {{ item.a }}</div>
+            </div>
+            {% endfor %}
+        </section>
+
+        <section class="section">
+            <h2>OOPs (Object-Oriented Programming)</h2>
+            {% for item in oops_qa %}
+            <div class="qa-card">
+                <div class="q">Q: {{ item.q }}</div>
+                <div class="a">A: {{ item.a }}</div>
+            </div>
+            {% endfor %}
+        </section>
+
+        <section class="section">
+            <h2>Real-Time Scenarios</h2>
+            {% for item in scenarios %}
+            <div class="qa-card">
+                <div class="q">Q: {{ item.q }}</div>
+                <div class="a">A: {{ item.a }}</div>
+            </div>
+            {% endfor %}
+        </section>
+    </main>
+</body>
+</html>

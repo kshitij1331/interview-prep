@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Prep - Python, AWS, Data Engineering</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f0f12;
+            --bg-card: #1a1a20;
+            --accent: #00d4aa;
+            --accent-dim: #00a884;
+            --text: #e8e8ed;
+            --text-muted: #888;
+            --border: #2a2a32;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg-dark);
+            color: var(--text);
+            min-height: 100vh;
+            background-image: radial-gradient(ellipse at 20% 0%, rgba(0,212,170,0.08) 0%, transparent 50%);
+        }
+        .header {
+            padding: 24px 32px;
+            border-bottom: 1px solid var(--border);
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+        .tagline { font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; }
+        .main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #fff 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .subtitle { color: var(--text-muted); margin-bottom: 40px; font-size: 1.05rem; }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.25s;
+        }
+        .card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,212,170,0.15);
+        }
+        .card-icon { font-size: 2rem; margin-bottom: 12px; }
+        .card h2 { font-size: 1.2rem; margin-bottom: 8px; }
+        .card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.5; }
+        .card.badge { position: relative; }
+        .card.badge::after {
+            content: 'Coming Soon';
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            font-size: 0.7rem;
+            background: var(--border);
+            padding: 4px 8px;
+            border-radius: 6px;
+            color: var(--text-muted);
+        }
+        .jd-ref {
+            margin-top: 48px;
+            padding: 20px;
+            background: var(--bg-card);
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+        }
+        .jd-ref h3 { font-size: 1rem; margin-bottom: 12px; color: var(--accent); }
+        .jd-ref p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Interview Prep</div>
+        <div class="tagline">Python · AWS · Data Engineering</div>
+    </header>
+    <main class="main">
+        <h1>Master Your Next Interview</h1>
+        <p class="subtitle">Practice questions, run code examples, and prepare for real-world scenarios.</p>
+        <div class="card-grid">
+            <a href="/python" class="card">
+                <div class="card-icon">🐍</div>
+                <h2>Python</h2>
+                <p>Q&A, OOPs, real-time scenarios. Interactive interpreter with Inheritance, Fibonacci, Factorial, Encapsulation, Prime, Armstrong & more.</p>
+            </a>
+            <a href="#" class="card badge">
+                <div class="card-icon">☁️</div>
+                <h2>AWS</h2>
+                <p>Cloud architecture, EC2, S3, Lambda, IAM, CloudWatch, DevOps practices.</p>
+            </a>
+            <a href="#" class="card badge">
+                <div class="card-icon">📊</div>
+                <h2>Data Engineering</h2>
+                <p>ETL, Spark, SQL, data pipelines, streaming.</p>
+            </a>
+        </div>
+        <div class="jd-ref">
+            <h3>Reference JD (4–9 yrs: AWS, Python)</h3>
+            <p>Cloud Architecture · Monitoring & Optimization · Security & Compliance · Troubleshooting · Integration · Python/Bash scripting · Docker/Kubernetes · CloudWatch</p>
+        </div>
+    </main>
+</body>
+</html>
